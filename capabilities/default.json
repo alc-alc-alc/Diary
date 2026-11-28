@@ -1,0 +1,22 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "fs:default",
+    "shell:default",
+    "deep-link:default",
+    "os:default",
+    "safe-area-insets-css:default",
+    {
+      "identifier": "http:default",
+      "allow": [
+        { "url": "https://h.alc1.ru/**" },
+        { "url": "https://auth.alc1.ru/**" }
+      ]
+    }
+  ]
+}
